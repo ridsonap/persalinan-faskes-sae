@@ -4,7 +4,7 @@ District-level (kabupaten/kota) estimates of the share of recent live births tha
 in a health facility, for all 514 districts of Indonesia in 2025 and 2026. The repository also holds
 the covariates, the neighbourhood graph and the R code behind the article:
 
-> [Authors] (2026). Births outside health facilities in Indonesia's 514 districts, 2025–2026: a
+> Al Farizal P, R. (2026). Births outside health facilities in Indonesia's 514 districts, 2025–2026: a
 > spatio-temporal small area model for survey proportions with many zero estimates. *Spatial and
 > Spatio-temporal Epidemiology* (submitted).
 
